@@ -1,87 +1,94 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>個人履歷</title>
-
-    <style>
-        body {
-            font-family: sans-serif;
-            background-color: #f0f4f8;
-            padding: 30px;
-        }
-
-        .card {
-            max-width: 700px;
-            margin: auto;
-            background: white;
-            padding: 30px;
-            border-radius: 16px;
-            box-shadow: 0 4px 15px #00000015;
-        }
-
-        h1 {
-            color: #183153;
-        }
-
-        h2 {
-            color: #2874a6;
-            border-bottom: 2px solid #eeeeee;
-            padding-bottom: 8px;
-        }
-
-        button {
-            background: #2874a6;
-            color: white;
-            padding: 12px 24px;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background: #183153;
-        }
-
-        @media (max-width: 600px) {
-            body {
-                padding: 8px;
-            }
-
-            .card {
-                padding: 18px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-    <div class="card">
-        <h1>張謦安</h1>
-        <p>AI 應用工程師</p>
-
-        <h2>自我介紹</h2>
-        <p>喜歡學習人工智慧與網頁開發。</p>
-
-        <h2>專業技能</h2>
-        <ul>
-            <li>Python</li>
-            <li>HTML / CSS</li>
-            <li>JavaScript</li>
-        </ul>
-
-        <h2>專案經驗</h2>
-        <p>AI 智慧客服系統</p>
-        <p>文件問答系統</p>
-
-        <button onclick="hello()">聯絡我</button>
-    </div>
-
-    <script>
-        function hello() {
-            alert("感謝您的聯絡！");
-        }
-    </script>
-</body>
-</html>
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>張謦安｜AI 應用工程師・專案與履歷</title>
+<style>
+:root{--ink:#112f30;--green:#006952;--muted:#476462;--line:#cfdfda;--paper:#fcfdfb;--mint:#e4f4eb;--grid:#00695212;--r:12px;--gap:24px}
+*{box-sizing:border-box}body{margin:0;font:16px/1.8 system-ui,"PingFang TC",sans-serif;color:var(--ink);background:var(--paper)}
+.wrap{width:min(1056px,90%);margin:auto}
+header,nav,.row,.brand,footer,.actions{display:flex;align-items:center;gap:var(--gap)}
+header,footer,.row{justify-content:space-between}header{height:80px}
+a,button{font:inherit;text-decoration:none;color:inherit;font-weight:600;cursor:pointer}
+a:hover{color:var(--green);text-decoration:underline;text-underline-offset:6px}
+:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.brand{gap:12px;letter-spacing:.08em}.brand svg{width:36px;fill:var(--green)}
+.hero{background:var(--mint);border-block:1px solid var(--line)}
+.hero .row{padding:64px 0;gap:48px}
+small,time,.label{font:600 14px/1.6 ui-monospace,monospace;color:var(--green);letter-spacing:.06em}
+.label{display:flex;align-items:center;gap:12px}.label:before{content:"";width:32px;height:2px;background:currentColor}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(56px,6vw,80px);line-height:1.25;letter-spacing:.08em;margin:16px 0 4px}
+.role{font-size:26px;color:var(--green);font-weight:650}
+p{color:var(--muted);text-wrap:pretty}.intro{font-size:18px;max-width:31em;margin:16px 0 28px}
+.actions{gap:12px}button,.actions a{border:1px solid var(--line);background:var(--paper);padding:8px 20px;border-radius:32px}
+.actions a{padding:12px 24px;border-color:var(--green);color:var(--green)}
+.actions a:first-child,button[aria-pressed=true]{background:var(--green);color:var(--paper)}
+.actions a:hover,button:hover{background:var(--ink);color:var(--paper);text-decoration:none}
+figure{margin:0;width:37%;flex:none;display:grid;justify-items:center;background:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;padding:24px 0}
+.frame{position:relative;width:68%;border:8px solid var(--paper);border-radius:var(--r);box-shadow:0 16px 36px var(--grid)}
+img{width:100%;height:auto;display:block;border-radius:6px}
+.frame:before,.frame:after{content:"";position:absolute;width:32px;height:32px;border:3px solid var(--green)}
+.frame:before{top:-20px;left:-20px;border-right:none;border-bottom:none}.frame:after{bottom:-20px;right:-20px;border-top:none;border-left:none}
+section{padding:64px 0}h2{font-size:32px;margin:4px 0 24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+article,.detail{display:grid;grid-template-columns:max(18%,168px) 1fr;border-top:1px solid var(--line);padding:24px 0}
+article[hidden]{display:none}time{margin-top:6px}h3{font-size:21px;margin-bottom:6px}
+#skills{background:var(--mint)}.detail{padding:16px 0}.detail b{color:var(--green)}
+footer{padding:32px 0;border-top:1px solid var(--line)}
+@media(max-width:760px){
+header{height:64px}.brand span{display:none}nav{gap:16px;font-size:14px}
+.hero .row{position:relative;display:block;padding:40px 0}
+figure{position:absolute;right:0;top:44px;width:min(28%,120px);padding:0;background:none}.frame{width:100%;border-width:4px}.frame:before,.frame:after{display:none}
+h1{font-size:44px}.role{font-size:20px}.intro{font-size:16px;margin-top:32px}
+.label,small{font-size:12px}.label:before{width:16px}.actions a{padding:10px 16px}
+section{padding:40px 0}button{padding:8px 12px;font-size:14px}
+article,.detail{grid-template-columns:1fr;gap:4px}h3{font-size:19px}footer{font-size:14px}
+}
+@media print{nav,.actions,.filters,footer{display:none}article[hidden]{display:grid}article,.detail{break-inside:avoid}section{padding:16px 0}}
+</style>
+<header class="wrap" id="top"><a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 1 36 10 18 19 0 10ZM0 17l5-2.5 13 6.5 13-6.5 5 2.5-18 9ZM0 24l5-2.5 13 6.5 13-6.5 5 2.5-18 9Z"/></svg><span>張謦安</span></a><nav><a href="#projects">專案經歷</a><a href="#skills">專業技能</a><a href="#history">學經歷</a></nav></header>
+<main>
+<div class="hero"><div class="wrap row"><div>
+<div class="label">TAIPEI, TW</div><h1>張謦安</h1><div class="role">AI 應用工程師</div>
+<p class="intro">我畢業於輔仁大學法律系，現在用 Python 開發影像檢測、語音轉錄與資料分析工具。我重視結果能否追溯，也讓使用者在關鍵步驟保有最後決定權。</p>
+<div class="actions"><a href="#projects">瀏覽專案　↓</a><a href="https://github.com/louis8791">GitHub　↗</a></div></div>
+<figure><div class="frame"><img src="portrait.png" width="551" height="689" alt="張謦安個人照"></div></figure></div></div>
+<section class="wrap" id="projects"><small>01 / PROJECTS</small><h2>專案經歷</h2>
+<div class="filters" role="group" aria-label="依類別篩選專案">
+<button aria-pressed="true">全部 15</button><button aria-pressed="false">影像與影音</button><button aria-pressed="false">資料分析</button><button aria-pressed="false">AI 應用</button><button aria-pressed="false">平台與工具</button></div>
+<div aria-live="polite"><article data-group="1"><time>2026.11</time><div><h3>鋼板表面瑕疵 AOI 檢測系統</h3><p>YOLO11＋OpenCV 辨識 6 類鋼板瑕疵並自動記錄；負責資料、檢測程式與模型治理；規劃 6 組單變因實驗，測試集 mAP@50＝0.613。</p></div></article>
+<article data-group="2"><time>2026.11</time><div><h3>電商價格比較分析系統</h3><p>使用 Python 擷取 PChome、momo 商品資料，以 Streamlit、Plotly 分析兩平台價格帶與分布。</p></div></article>
+<article data-group="2"><time>2026.11</time><div><h3>政府開放資料分析儀表板</h3><p>整合臺南停車場與上市公司 ESG 公開資料，處理編碼、缺值，透過 Streamlit 顯示統計、排行與地圖。</p></div></article>
+<article data-group="3"><time>2026.10</time><div><h3>公關人物事件雷達</h3><p>FastAPI＋SQLite＋RSS 整合新聞追蹤；以 Ollama／OpenAI 輔助事件判讀，保留來源、人工覆核及失敗紀錄（本機系統）。</p></div></article>
+<article data-group="3"><time>2026.09</time><div><h3>本機 AI 改稿工作檯</h3><p>整合本機 Qwen2.5 產生改稿架構、候選稿及差異比較，由使用者確認採用；無須將稿件傳至雲端。</p></div></article>
+<article data-group="4"><time>2026.09</time><div><h3>群組打卡統計儀表板</h3><p>貼上群組接龍，自動計算 8 週完成率並匯出 PDF；姓名於裝置端加密，雲端僅保存密文。</p></div></article>
+<article data-group="4"><time>2026.09</time><div><h3>雙人行程推薦平台 Sideby</h3><p>雙方分別填寫私密偏好，產生 3 套路線供共同決策；串接 Google 地點及 1,121 筆場地資料（PostgreSQL），已公開部署。</p></div></article>
+<article data-group="1"><time>2026.08</time><div><h3>離線語音轉文字工具</h3><p>非技術使用者雙擊即可本機轉錄與產生字幕；對照測試追查長片重複句原因，重複次數由 50 降為 0。</p></div></article>
+<article data-group="1"><time>2026.08</time><div><h3>多模型字幕流程治理框架</h3><p>限制模型只能寫入指定欄位，記錄模型、狀態與來源；摘要失敗不阻塞字幕，人工修改不會被模型重跑覆蓋。</p></div></article>
+<article data-group="4"><time>2026.08</time><div><h3>規則式文化分析平台</h3><p>公開網站提供 11 項工具；使用確定性規則，輸入相同結果一致；採個資最小化，預測模型 0/5 未過驗收而不上線。</p></div></article>
+<article data-group="1"><time>2026.07</time><div><h3>AI 影音審稿與剪輯工作台</h3><p>接案開發，整合看片、逐字稿、摘要、剪輯與字幕；7.4 小時長片實測轉錄提速約 2.5 倍，6,557 句逐字稿幻覺句為 0；多人部署待驗收。</p></div></article>
+<article data-group="3"><time>2026.07</time><div><h3>AI 訪談與文章撰寫助理</h3><p>FastAPI＋Next.js 建立逐題訪談、原話保留及素材來源追蹤；加入隱私檢查與人工審核，目前為 Mock-first MVP。</p></div></article>
+<article data-group="4"><time>2026</time><div><h3>公文自動分類整理工具</h3><p>離線處理壓縮檔內公文，分類、重新命名並輸出 Excel 目錄；低信心案件交人工確認，不改寫公文內容。</p></div></article>
+<article data-group="3"><time>2026</time><div><h3>AI 協作知識管理系統</h3><p>將規則、任務、決策等資訊分為 8 類並設定優先順序，降低 AI 交接誤用舊資料風險；6 項本機工具通過 15 項測試。</p></div></article>
+<article data-group="4"><time>2026</time><div><h3>Obsidian AI 知識庫 MCP</h3><p>實作本機 MCP Server，提供筆記搜尋、讀取與決策追加，並檢查專案文件權限、限制越界讀寫及 Git 高風險操作。</p></div></article></div></section>
+<section id="skills"><div class="wrap"><small>02 / SKILLS</small><h2>技能與語言</h2>
+<div class="detail"><b>影像與語音</b>YOLO11、OpenCV、Whisper、FFmpeg</div>
+<div class="detail"><b>開發與資料分析</b>Python、Pandas、Streamlit、Plotly、FastAPI、Next.js、PostgreSQL、SQLite</div>
+<div class="detail"><b>AI 與開發工具</b>Ollama、MCP、Claude Code、Codex、Git、GitHub、GitHub Actions</div>
+<div class="detail"><b>語言能力</b>中文（母語）、英文（中等）</div></div></section>
+<section class="wrap" id="history"><small>03 / BACKGROUND</small><h2>學歷、經歷與獲獎</h2>
+<div class="detail"><b>2020–2024</b>輔仁大學法律學系｜學士</div>
+<div class="detail"><b>2023.09–2024.01</b>輔仁大學法律辯論社｜副社長</div>
+<div class="detail"><b>2023.07.10–07.15</b>永然聯合法律事務所高雄所｜實習生</div>
+<div class="detail"><b>2022.09–2023.09</b>高雄市中正高中演辯社｜指導老師</div>
+<div class="detail"><b>2021.09–2022.06</b>輔仁大學健言社｜社長</div>
+<div class="detail"><b>2021.08–2022.08</b>台南護專演辯社｜指導老師</div>
+<div class="detail"><b>2022</b>司法院大專校院法治教育創新行動方案競賽｜團體第三名</div>
+<div class="detail"><b>2021</b>海峽兩岸大學生辯論錦標賽｜團體第五名</div>
+</section></main>
+<footer class="wrap"><a href="https://github.com/louis8791">GitHub / louis8791 ↗</a><a href="#top">回到頂端 ↑</a></footer>
+<script>
+const buttons=document.querySelectorAll('button');
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
+ document.querySelectorAll('article').forEach(a=>a.hidden=i!==0 && Number(a.dataset.group)!==i);
+});
+</script></html>
