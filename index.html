@@ -1,53 +1,102 @@
 <!doctype html>
-<html lang="zh-Hant"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>張謦安 Louis Chang — AI 應用工程師</title>
-<meta name="description" content="從法律、辯論到 AI 應用開發。張謦安的 15 個專案，涵蓋影像檢測、影音處理和資料分析。">
-<link rel="stylesheet" href="style.css?v=aurora1"><script src="app.js?v=aurora1" defer></script></head>
-<body id="top"><header><div class="wrap bar">
-<a class="logo" href="#top"><svg viewBox="0 0 40 36" width="36" aria-hidden="true"><path d="M12 3 3 30h14M36 6H24l-6 17h14" stroke="currentColor" stroke-width="5" fill="none"/></svg>Louis Chang</a>
-<nav><a href="#featured">精選作品</a><a href="#projects">專案庫</a><a href="#about">關於我</a><a class="github" href="https://github.com/louis8791">GitHub ↗</a></nav>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>張謦安 Louis Chang ｜ AI 應用工程師作品集</title>
+<meta name="description" content="張謦安的作品與履歷。從法律辯論走進 AI 工程，開發影像檢測、影音編輯與資料分析工具。">
+<link rel="stylesheet" href="style.css?v=f684b301a5">
+<script defer src="app.js?v=38cd127756"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="logo" href="#top" aria-label="Louis Chang 首頁"><svg width="38" viewBox="0 0 40 36" aria-hidden="true"><path d="M12 3 3 30h14M36 6H24l-6 17h14" stroke="currentColor" stroke-width="5" fill="none"/></svg>Louis Chang</a>
+<nav><a href="#featured">精選作品</a><a href="#projects">專案庫</a><a href="#about">關於我</a><a class="gh" href="https://github.com/louis8791">GitHub ↗</a></nav>
 </div></header>
-<main class="wrap">
-<div class="hero"><div class="intro">
-<small><i></i> TAIPEI, TAIWAN</small>
-<h1>Louis Chang<em>.</em></h1>
-<h2>張謦安 <span>AI 應用工程師</span></h2>
-<p>從法律與辯論走進 AI 開發。我用 Python 打造影像檢測、影音剪輯與資料分析工具，讓使用者看得見結果，也能追溯每一步判斷。</p>
-<div class="actions"><a class="primary" href="#featured">探索作品　↓</a><a href="#about">關於我　↗</a></div>
+<main>
+<div class="hero wrap">
+<div class="intro">
+<small><i></i> AI APPLICATION ENGINEER</small>
+<h1>張謦安 <em>Louis Chang</em></h1>
+<h2>從法律辯論走進 AI 開發。</h2>
+<p>我在台北從事 AI 應用開發。我用 Python 做影像檢測、影音剪輯和資料分析工具，讓人能回頭查證 AI 的每個判斷。</p>
+<div class="actions"><a href="#featured">看精選作品　↓</a><a href="#about">我的經歷 ↗</a></div>
 </div>
-<div class="art"><button class="shape" aria-label="切換粒子造型" aria-pressed="false"><canvas id="knot" aria-hidden="true"></canvas><span>⟳　切換造型</span></button></div></div>
-<div class="metrics"><div>15<small>開發專案</small></div><div>2.5<em>×</em><small>長片轉錄提速（約）</small></div><div>6<small>鋼板瑕疵類別</small></div><div>1,121<small>行程平台場地資料</small></div></div>
-<section id="featured"><div class="heading"><h2>精選作品</h2><small>SELECTED WORK</small><a href="#projects">全部專案 ↓</a></div>
-<div class="cards"><button class="card" data-i="0"><canvas width="720" height="360" aria-hidden="true"></canvas><span class="body"><small>01　/　YOLO11 · OpenCV</small><strong>鋼板表面瑕疵檢測<span>↗</span></strong><span>辨識六類鋼板瑕疵，透過六組單變因實驗比較模型表現。</span></span></button>
-<button class="card" data-i="10"><canvas width="720" height="360" aria-hidden="true"></canvas><span class="body"><small>02　/　語音辨識 · 影音處理</small><strong>AI 影音審稿與剪輯<span>↗</span></strong><span>從逐字稿到剪輯與字幕，7.4 小時長片的轉錄速度提升約 2.5 倍。</span></span></button>
-<button class="card" data-i="3"><canvas width="720" height="360" aria-hidden="true"></canvas><span class="body"><small>03　/　FastAPI · SQLite · RSS</small><strong>公關人物事件雷達<span>↗</span></strong><span>追蹤新聞事件，讓每次 AI 判讀都能回到原始報導。</span></span></button>
-<button class="card" data-i="6"><canvas width="720" height="360" aria-hidden="true"></canvas><span class="body"><small>04　/　Google 地點 · PostgreSQL</small><strong>Sideby 雙人行程推薦<span>↗</span></strong><span>兩個人各自填寫偏好，從 1,121 筆場地資料中規劃三套行程。</span></span></button>
-<button class="card" data-i="1"><canvas width="720" height="360" aria-hidden="true"></canvas><span class="body"><small>05　/　Python · Streamlit · Plotly</small><strong>電商價格比較分析<span>↗</span></strong><span>比較 PChome 與 momo 的商品分布，找出兩個平台的價格帶差異。</span></span></button>
-<button class="card" data-i="13"><canvas width="720" height="360" aria-hidden="true"></canvas><span class="body"><small>06　/　知識管理 · 自動化測試</small><strong>AI 協作知識管理<span>↗</span></strong><span>將專案規則與決策分成八類，讓 AI 接手時能辨別哪一份資料有效。</span></span></button>
+<figure><div class="photo"><img src="portrait.png" width="551" height="689" alt="張謦安"></div>
+<svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15" stroke="currentColor" stroke-width="11"/></svg>
+<figcaption>TAIPEI　/　TAIWAN <span>25° N</span></figcaption></figure>
+</div>
+<section class="gallery" id="featured"><div class="wrap">
+<div class="heading"><div><small>01　/　SELECTED WORK</small><h2>精選作品</h2></div>
+<div class="controls"><output>01 / 05</output><button aria-label="上一件作品">←</button><button aria-label="下一件作品">→</button></div></div>
+<div class="track" tabindex="0" role="region" aria-label="精選作品，可左右滑動"><button class="card" data-url="https://louis8791-sideby-frontend.louis8791.workers.dev/" data-index="6">
+    <span class="frame"><img src="images/sideby.jpg" alt="公開網站截圖｜Sideby 雙人行程規劃首頁"></span>
+    <span class="meta">01 / 雙人行程推薦平台 Sideby</span>
+    <strong>兩個人的偏好，一起排進行程 <span>↗</span></strong>
+    <span class="credit">公開網站截圖</span></button>
+<button class="card" data-url="https://github.com/louis8791/industrial-ai-visual-inspection" data-index="0">
+    <span class="frame"><img src="images/aoi.png" alt="模型預測結果｜六類鋼板表面瑕疵與定位框"></span>
+    <span class="meta">02 / 鋼板表面瑕疵 AOI 檢測系統</span>
+    <strong>在鋼板上找出六類瑕疵 <span>↗</span></strong>
+    <span class="credit">模型預測結果</span></button>
+<button class="card" data-url="" data-index="10">
+    <span class="frame"><img src="images/demo1.jpg" alt="專案影片畫面｜摘要與原始逐字稿對照"></span>
+    <span class="meta">03 / AI 影音審稿與剪輯工作台</span>
+    <strong>從一句摘要，回到影片那一秒 <span>↗</span></strong>
+    <span class="credit">專案影片畫面</span></button>
+<button class="card" data-url="" data-index="3">
+    <span class="frame"><img src="images/demo2.jpg" alt="專案影片畫面｜事件判讀與人工覆核的抽樣結果"></span>
+    <span class="meta">04 / 公關人物事件雷達</span>
+    <strong>哪些新聞還需要人來判讀？ <span>↗</span></strong>
+    <span class="credit">專案影片畫面</span></button>
+<button class="card" data-url="https://github.com/louis8791/group-checkin-dashboard" data-index="5">
+    <span class="frame"><img src="images/demo5.jpg" alt="專案影片畫面｜資料在裝置端加密後上傳"></span>
+    <span class="meta">05 / 群組打卡統計儀表板</span>
+    <strong>算出八週完成率，保護參與者姓名 <span>↗</span></strong>
+    <span class="credit">專案影片畫面</span></button></div>
 </div></section>
-<section id="projects"><div class="heading"><h2>專案庫</h2><small>PROJECT ARCHIVE</small></div>
-<div class="filters" role="group" aria-label="專案分類"><button aria-pressed="true">全部 15</button><button aria-pressed="false">影像與影音</button><button aria-pressed="false">資料分析</button><button aria-pressed="false">AI 應用</button><button aria-pressed="false">平台與工具</button></div>
-<div aria-live="polite"><article data-group="1"><time>2026.11</time><div><h3>鋼板表面瑕疵 AOI 檢測系統</h3><p>YOLO11＋OpenCV 辨識 6 類鋼板瑕疵並自動記錄；負責資料、檢測程式與模型治理；規劃 6 組單變因實驗，測試集 mAP@50＝0.613。</p></div></article>
-<article data-group="2"><time>2026.11</time><div><h3>電商價格比較分析系統</h3><p>使用 Python 擷取 PChome、momo 商品資料，以 Streamlit、Plotly 分析兩平台價格帶與分布。</p></div></article>
-<article data-group="2"><time>2026.11</time><div><h3>政府開放資料分析儀表板</h3><p>整合臺南停車場與上市公司 ESG 公開資料，處理編碼、缺值，透過 Streamlit 顯示統計、排行與地圖。</p></div></article>
-<article data-group="3"><time>2026.10</time><div><h3>公關人物事件雷達</h3><p>FastAPI＋SQLite＋RSS 整合新聞追蹤；以 Ollama／OpenAI 輔助事件判讀，保留來源、人工覆核及失敗紀錄（本機系統）。</p></div></article>
-<article data-group="3"><time>2026.09</time><div><h3>本機 AI 改稿工作檯</h3><p>整合本機 Qwen2.5 產生改稿架構、候選稿及差異比較，由使用者確認採用；無須將稿件傳至雲端。</p></div></article>
-<article data-group="4"><time>2026.09</time><div><h3>群組打卡統計儀表板</h3><p>貼上群組接龍，自動計算 8 週完成率並匯出 PDF；姓名於裝置端加密，雲端僅保存密文。</p></div></article>
-<article data-group="4"><time>2026.09</time><div><h3>雙人行程推薦平台 Sideby</h3><p>雙方分別填寫私密偏好，產生 3 套路線供共同決策；串接 Google 地點及 1,121 筆場地資料（PostgreSQL），已公開部署。</p></div></article>
-<article data-group="1"><time>2026.08</time><div><h3>離線語音轉文字工具</h3><p>非技術使用者雙擊即可本機轉錄與產生字幕；對照測試追查長片重複句原因，重複次數由 50 降為 0。</p></div></article>
-<article data-group="1"><time>2026.08</time><div><h3>多模型字幕流程治理框架</h3><p>限制模型只能寫入指定欄位，記錄模型、狀態與來源；摘要失敗不阻塞字幕，人工修改不會被模型重跑覆蓋。</p></div></article>
-<article data-group="4"><time>2026.08</time><div><h3>規則式文化分析平台</h3><p>公開網站提供 11 項工具；使用確定性規則，輸入相同結果一致；採個資最小化，預測模型 0/5 未過驗收而不上線。</p></div></article>
-<article data-group="1"><time>2026.07</time><div><h3>AI 影音審稿與剪輯工作台</h3><p>接案開發，整合看片、逐字稿、摘要、剪輯與字幕；7.4 小時長片實測轉錄提速約 2.5 倍，6,557 句逐字稿幻覺句為 0；多人部署待驗收。</p></div></article>
-<article data-group="3"><time>2026.07</time><div><h3>AI 訪談與文章撰寫助理</h3><p>FastAPI＋Next.js 建立逐題訪談、原話保留及素材來源追蹤；加入隱私檢查與人工審核，目前為 Mock-first MVP。</p></div></article>
-<article data-group="4"><time>2026</time><div><h3>公文自動分類整理工具</h3><p>離線處理壓縮檔內公文，分類、重新命名並輸出 Excel 目錄；低信心案件交人工確認，不改寫公文內容。</p></div></article>
-<article data-group="3"><time>2026</time><div><h3>AI 協作知識管理系統</h3><p>將規則、任務、決策等資訊分為 8 類並設定優先順序，降低 AI 交接誤用舊資料風險；6 項本機工具通過 15 項測試。</p></div></article>
-<article data-group="4"><time>2026</time><div><h3>Obsidian AI 知識庫 MCP</h3><p>實作本機 MCP Server，提供筆記搜尋、讀取與決策追加，並檢查專案文件權限、限制越界讀寫及 Git 高風險操作。</p></div></article></div></section>
-<section id="about"><div class="heading"><h2>關於我</h2><small>ABOUT ME</small></div>
-<div class="profile"><img src="portrait.png" alt="張謦安" loading="lazy" width="551" height="689"><div><h3>從法律辯論到 AI 開發</h3><p>在輔仁大學法律系讀書、帶演辯社時，我習慣先追問一個結論的依據。現在做 AI 工具，我也把這個習慣帶進設計裡。</p><p>例如，新聞事件雷達保留每則報導的來源，讓人能回頭核對。字幕工具則把人工修訂和模型輸出分開，避免重新執行時覆蓋已經校對好的文字。</p></div></div>
-<h3>技能與語言</h3><div class="detail"><b>影像與語音</b>YOLO11、OpenCV、Whisper、FFmpeg</div><div class="detail"><b>開發與資料分析</b>Python、Pandas、Streamlit、Plotly、FastAPI、Next.js、PostgreSQL、SQLite</div><div class="detail"><b>AI 與開發工具</b>Ollama、MCP、Claude Code、Codex、Git、GitHub、GitHub Actions</div><div class="detail"><b>語言能力</b>中文（母語）、英文（中等）</div>
-<h3>學歷、經歷與獲獎</h3><div class="detail"><b>2020–2024</b>輔仁大學法律學系｜學士</div><div class="detail"><b>2023.09–2024.01</b>輔仁大學法律辯論社｜副社長</div><div class="detail"><b>2023.07.10–07.15</b>永然聯合法律事務所高雄所｜實習生</div><div class="detail"><b>2022.09–2023.09</b>高雄市中正高中演辯社｜指導老師</div><div class="detail"><b>2021.09–2022.06</b>輔仁大學健言社｜社長</div><div class="detail"><b>2021.08–2022.08</b>台南護專演辯社｜指導老師</div><div class="detail"><b>2022</b>司法院大專校院法治教育創新行動方案競賽｜團體第三名</div><div class="detail"><b>2021</b>海峽兩岸大學生辯論錦標賽｜團體第五名</div>
-</section></main>
+<section id="projects" class="wrap">
+<div class="heading"><div><small>02　/　PROJECT INDEX</small><h2>專案庫 <sup>15</sup></h2></div></div>
+<div class="filters" role="group" aria-label="專案分類"><button aria-pressed="true">全部</button><button aria-pressed="false">影像與影音</button><button aria-pressed="false">資料分析</button><button aria-pressed="false">AI 應用</button><button aria-pressed="false">平台與工具</button></div>
+<div aria-live="polite"><article data-group="1"><time>2026.11</time>
+    <div><h3>鋼板表面瑕疵 AOI 檢測系統</h3><p>YOLO11＋OpenCV 辨識 6 類鋼板瑕疵並自動記錄；負責資料、檢測程式與模型治理；規劃 6 組單變因實驗，測試集 mAP@50＝0.613。</p></div></article>
+<article data-group="2"><time>2026.11</time>
+    <div><h3>電商價格比較分析系統</h3><p>使用 Python 擷取 PChome、momo 商品資料，以 Streamlit、Plotly 分析兩平台價格帶與分布。</p></div></article>
+<article data-group="2"><time>2026.11</time>
+    <div><h3>政府開放資料分析儀表板</h3><p>整合臺南停車場與上市公司 ESG 公開資料，處理編碼、缺值，透過 Streamlit 顯示統計、排行與地圖。</p></div></article>
+<article data-group="3"><time>2026.10</time>
+    <div><h3>公關人物事件雷達</h3><p>FastAPI＋SQLite＋RSS 整合新聞追蹤；以 Ollama／OpenAI 輔助事件判讀，保留來源、人工覆核及失敗紀錄（本機系統）。</p></div></article>
+<article data-group="3"><time>2026.09</time>
+    <div><h3>本機 AI 改稿工作檯</h3><p>整合本機 Qwen2.5 產生改稿架構、候選稿及差異比較，由使用者確認採用；無須將稿件傳至雲端。</p></div></article>
+<article data-group="4"><time>2026.09</time>
+    <div><h3>群組打卡統計儀表板</h3><p>貼上群組接龍，自動計算 8 週完成率並匯出 PDF；姓名於裝置端加密，雲端僅保存密文。</p></div></article>
+<article data-group="4"><time>2026.09</time>
+    <div><h3>雙人行程推薦平台 Sideby</h3><p>雙方分別填寫私密偏好，產生 3 套路線供共同決策；串接 Google 地點及 1,121 筆場地資料（PostgreSQL），已公開部署。</p></div></article>
+<article data-group="1"><time>2026.08</time>
+    <div><h3>離線語音轉文字工具</h3><p>非技術使用者雙擊即可本機轉錄與產生字幕；對照測試追查長片重複句原因，重複次數由 50 降為 0。</p></div></article>
+<article data-group="1"><time>2026.08</time>
+    <div><h3>多模型字幕流程治理框架</h3><p>限制模型只能寫入指定欄位，記錄模型、狀態與來源；摘要失敗不阻塞字幕，人工修改不會被模型重跑覆蓋。</p></div></article>
+<article data-group="4"><time>2026.08</time>
+    <div><h3>規則式文化分析平台</h3><p>公開網站提供 11 項工具；使用確定性規則，輸入相同結果一致；採個資最小化，預測模型 0/5 未過驗收而不上線。</p></div></article>
+<article data-group="1"><time>2026.07</time>
+    <div><h3>AI 影音審稿與剪輯工作台</h3><p>接案開發，整合看片、逐字稿、摘要、剪輯與字幕；7.4 小時長片實測轉錄提速約 2.5 倍，6,557 句逐字稿幻覺句為 0；多人部署待驗收。</p></div></article>
+<article data-group="3"><time>2026.07</time>
+    <div><h3>AI 訪談與文章撰寫助理</h3><p>FastAPI＋Next.js 建立逐題訪談、原話保留及素材來源追蹤；加入隱私檢查與人工審核，目前為 Mock-first MVP。</p></div></article>
+<article data-group="4"><time>2026</time>
+    <div><h3>公文自動分類整理工具</h3><p>離線處理壓縮檔內公文，分類、重新命名並輸出 Excel 目錄；低信心案件交人工確認，不改寫公文內容。</p></div></article>
+<article data-group="3"><time>2026</time>
+    <div><h3>AI 協作知識管理系統</h3><p>將規則、任務、決策等資訊分為 8 類並設定優先順序，降低 AI 交接誤用舊資料風險；6 項本機工具通過 15 項測試。</p></div></article>
+<article data-group="4"><time>2026</time>
+    <div><h3>Obsidian AI 知識庫 MCP</h3><p>實作本機 MCP Server，提供筆記搜尋、讀取與決策追加，並檢查專案文件權限、限制越界讀寫及 Git 高風險操作。</p></div></article></div>
+</section>
+<section id="about"><div class="wrap">
+<small>03　/　BACKGROUND</small>
+<div class="story"><h2>從辯論場到<br>開發現場<span>。</span></h2><div>
+<p>在輔仁大學法律系讀書、帶演辯社時，我習慣先問「這個結論的依據在哪裡？」現在做 AI 工具，我把這個問題帶進了產品設計。</p>
+<p>例如，事件雷達會保留每則新聞的來源，影音工作台讓人從摘要找到原話。就算重新執行字幕模型，使用者校對過的文字也會保留下來。</p></div></div>
+<h3 id="skills">技能與語言</h3><div class="row"><b>影像與語音</b><span>YOLO11、OpenCV、Whisper、FFmpeg</span></div><div class="row"><b>開發與資料分析</b><span>Python、Pandas、Streamlit、Plotly、FastAPI、Next.js、PostgreSQL、SQLite</span></div><div class="row"><b>AI 與開發工具</b><span>Ollama、MCP、Claude Code、Codex、Git、GitHub、GitHub Actions</span></div><div class="row"><b>語言能力</b><span>中文（母語）、英文（中等）</span></div>
+<h3 id="history">學歷、經歷與獲獎</h3><div class="row"><b>2020–2024</b><span>輔仁大學法律學系｜學士</span></div><div class="row"><b>2023.09–2024.01</b><span>輔仁大學法律辯論社｜副社長</span></div><div class="row"><b>2023.07.10–07.15</b><span>永然聯合法律事務所高雄所｜實習生</span></div><div class="row"><b>2022.09–2023.09</b><span>高雄市中正高中演辯社｜指導老師</span></div><div class="row"><b>2021.09–2022.06</b><span>輔仁大學健言社｜社長</span></div><div class="row"><b>2021.08–2022.08</b><span>台南護專演辯社｜指導老師</span></div><div class="row"><b>2022</b><span>司法院大專校院法治教育創新行動方案競賽｜團體第三名</span></div><div class="row"><b>2021</b><span>海峽兩岸大學生辯論錦標賽｜團體第五名</span></div>
+</div></section></main>
 <footer class="wrap"><a href="https://github.com/louis8791">GitHub / louis8791 ↗</a><a href="#top">回到頂端 ↑</a></footer>
-<dialog aria-labelledby="title"><form method="dialog"><button aria-label="關閉">×</button></form><small id="date"></small><h2 id="title"></h2><p id="desc"></p><small>作品封面為概念示意圖</small></dialog>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="關閉">×</button></form><small id="date"></small><h2 id="title"></h2><img alt=""><div class="caption"></div><p></p><a target="_blank" rel="noopener"></a></dialog>
 </body></html>

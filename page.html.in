@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>張謦安 Louis Chang ｜ AI 應用工程師作品集</title>
+<meta name="description" content="張謦安的作品與履歷。從法律辯論走進 AI 工程，開發影像檢測、影音編輯與資料分析工具。">
+<link rel="stylesheet" href="@css@">
+<script defer src="@js@"></script>
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="logo" href="#top" aria-label="Louis Chang 首頁"><svg width="38" viewBox="0 0 40 36" aria-hidden="true"><path d="M12 3 3 30h14M36 6H24l-6 17h14" stroke="currentColor" stroke-width="5" fill="none"/></svg>Louis Chang</a>
+<nav><a href="#featured">精選作品</a><a href="#projects">專案庫</a><a href="#about">關於我</a><a class="gh" href="https://github.com/louis8791">GitHub ↗</a></nav>
+</div></header>
+<main>
+<div class="hero wrap">
+<div class="intro">
+<small><i></i> AI APPLICATION ENGINEER</small>
+<h1>張謦安 <em>Louis Chang</em></h1>
+<h2>從法律辯論走進 AI 開發。</h2>
+<p>我在台北從事 AI 應用開發。我用 Python 做影像檢測、影音剪輯和資料分析工具，讓人能回頭查證 AI 的每個判斷。</p>
+<div class="actions"><a href="#featured">看精選作品　↓</a><a href="#about">我的經歷 ↗</a></div>
+</div>
+<figure><div class="photo"><img src="portrait.png" width="551" height="689" alt="張謦安"></div>
+<svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15" stroke="currentColor" stroke-width="11"/></svg>
+<figcaption>TAIPEI　/　TAIWAN <span>25° N</span></figcaption></figure>
+</div>
+<section class="gallery" id="featured"><div class="wrap">
+<div class="heading"><div><small>01　/　SELECTED WORK</small><h2>精選作品</h2></div>
+<div class="controls"><output>01 / @total@</output><button aria-label="上一件作品">←</button><button aria-label="下一件作品">→</button></div></div>
+<div class="track" tabindex="0" role="region" aria-label="精選作品，可左右滑動">@cards@</div>
+</div></section>
+<section id="projects" class="wrap">
+<div class="heading"><div><small>02　/　PROJECT INDEX</small><h2>專案庫 <sup>@count@</sup></h2></div></div>
+<div class="filters" role="group" aria-label="專案分類">@filters@</div>
+<div aria-live="polite">@entries@</div>
+</section>
+<section id="about"><div class="wrap">
+<small>03　/　BACKGROUND</small>
+<div class="story"><h2>從辯論場到<br>開發現場<span>。</span></h2><div>
+<p>在輔仁大學法律系讀書、帶演辯社時，我習慣先問「這個結論的依據在哪裡？」現在做 AI 工具，我把這個問題帶進了產品設計。</p>
+<p>例如，事件雷達會保留每則新聞的來源，影音工作台讓人從摘要找到原話。就算重新執行字幕模型，使用者校對過的文字也會保留下來。</p></div></div>
+<h3 id="skills">技能與語言</h3>@skills@
+<h3 id="history">學歷、經歷與獲獎</h3>@history@
+</div></section></main>
+<footer class="wrap"><a href="https://github.com/louis8791">GitHub / louis8791 ↗</a><a href="#top">回到頂端 ↑</a></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="關閉">×</button></form><small id="date"></small><h2 id="title"></h2><img alt=""><div class="caption"></div><p></p><a target="_blank" rel="noopener"></a></dialog>
+</body></html>
