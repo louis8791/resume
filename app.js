@@ -15,7 +15,9 @@ dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 const {sin,cos,PI}=Math, tau=2*PI;
 function sculpture(){
  const el=$('#knot'),c=el.getContext('2d'),motion=matchMedia('(prefers-reduced-motion: reduce)');
- let last=-100,angle=0;
+ const toggle=$('.shape'),lite=(navigator.hardwareConcurrency||8)<=4||matchMedia('(pointer:coarse)').matches;
+ const rings=lite?176:256,steps=lite?36:48;
+ let last=-100,angle=0,target=0,mix=0,frame,visible=false;
  function render(){
  const w=el.width,h=el.height,r=Math.min(w/7.3,h/7.5);
  c.clearRect(0,0,w,h);c.save();c.translate(w*.5,h*.495);
@@ -26,25 +28,45 @@ function sculpture(){
  c.beginPath();c.ellipse(0,0,3.42*r,1.25*r,0,0,tau);c.stroke();
  for(let t of [.3,3.36,5.7]){c.beginPath();c.arc(3.42*r*cos(t),1.25*r*sin(t),.038*r,0,tau);c.fillStyle='#9fefff';c.fill()}
  c.globalCompositeOperation='lighter';
- for(let j=0;j<320;j++){
- let t=tau*j/320,a=2*t+angle,b=3*t+.6,rad=2+.83*cos(b),x=rad*cos(a),y=rad*sin(a),z=sin(b);
+ for(let j=0;j<rings;j++){
+ let t=tau*j/rings,a=2*t+angle,b=3*t+.6,rad=2+.83*cos(b),x=rad*cos(a),y=rad*sin(a),z=sin(b);
  let d=-2.49*sin(b),len=Math.hypot(d,2*rad),nx=(2*rad*cos(a)+d*sin(a))/len,ny=(2*rad*sin(a)-d*cos(a))/len;
  let q=3*cos(b)/Math.hypot(len,3*cos(b));
- for(let k=0;k<56;k++){
- let f=k*tau/56,u=.59*cos(f),v=.59*sin(f);
+ for(let k=0;k<steps;k++){
+ let f=k*tau/steps,u=.59*cos(f),v=.59*sin(f);
  let X=x+nx*u+ny*q*v,Y=y+ny*u-nx*q*v,Z=z+v*Math.sqrt(1-q*q);
+ if(mix){
+ const lat=Math.asin(2*(k+.5)/steps-1),lon=t+angle*3+lat*1.4;
+ X+=(2.78*cos(lat)*cos(lon)-X)*mix;
+ Y+=(2.78*sin(lat)-Y)*mix;
+ Z+=(1.55*cos(lat)*sin(lon)-Z)*mix;
+ }
  let light=(Z+1.6)/3.2;
  c.fillStyle=light>.62?'#42e7fa':light>.32?'#3881ff':'#5451ee';
  c.globalAlpha=.32+.65*light;
- let s=r*(.014+.023*light);
+ let s=(lite?1.55:1.2)*r*(.014+.023*light);
  c.fillRect(X*r,(Y*.91-Z*.41)*r,s,s)
  }
  }
  c.restore()
  }
  new ResizeObserver(()=>{el.width=el.clientWidth*2;el.height=el.clientHeight*2;render()}).observe(el);
- function tick(t){if(!motion.matches&&t-last>65&&el.getBoundingClientRect().bottom>0){angle=.15*sin(t/4300);render();last=t}requestAnimationFrame(tick)}
- requestAnimationFrame(tick)
+ function start(){
+ cancelAnimationFrame(frame);
+ if(motion.matches){mix=target;angle=0;render();return}
+ if(visible)frame=requestAnimationFrame(tick)
+ }
+ function tick(t){
+ if(t-last>(mix!==target?25:lite?75:45)){
+ angle=.18*sin(t/3500);
+ mix+=Math.sign(target-mix)*Math.min(Math.abs(target-mix),Math.min(t-last,60)/850);
+ render();last=t
+ }
+ frame=requestAnimationFrame(tick)
+ }
+ toggle.onclick=()=>{target=1-target;toggle.setAttribute('aria-pressed',String(!!target));start()};
+ motion.addEventListener('change',start);
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;start()}).observe(el);
 }
 function cover(el,n){
  const c=el.getContext('2d'),ink=['#58fadd','#f6acfa','#69daff','#ffda86','#a3ffcb','#dbbeff'][n];
@@ -84,3 +106,28 @@ function cover(el,n){
  }
 }
 all('.card canvas').forEach(cover);sculpture();
+
+const fine=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+for(const el of all('.card,.actions a')){
+ const card=el.matches('.card');
+ let raf;
+ function clear(){
+  cancelAnimationFrame(raf);
+  el.style.removeProperty('transform');
+  el.style.removeProperty('--spot');
+ }
+ el.onpointermove=e=>{
+  if(!fine.matches||e.pointerType!=='mouse')return;
+  cancelAnimationFrame(raf);
+  raf=requestAnimationFrame(()=>{
+   const rect=el.getBoundingClientRect();
+   const x=(e.clientX-rect.left)/rect.width-.5,y=(e.clientY-rect.top)/rect.height-.5;
+   el.style.transform=card?
+    'perspective(950px) translateY(-5px) rotateX('+(-10*y)+'deg) rotateY('+(10*x)+'deg)':
+    'translate('+x*14+'px,'+y*12+'px)';
+   if(card)el.style.setProperty('--spot',((x+.5)*100)+'% '+((y+.5)*100)+'%');
+  });
+ };
+ el.onpointerleave=el.onpointercancel=clear;
+ fine.addEventListener('change',clear);
+}
