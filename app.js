@@ -58,3 +58,36 @@ for (const el of all('.card,.actions a')) {
   el.onpointerleave = el.onpointercancel = () => target.style.removeProperty('transform');
   fine.addEventListener('change',el.onpointerleave);
 }
+
+// Tie the reading line and shallow depth shifts to actual scroll position.
+function setupReadingMotion() {
+  const line = $('.reading path'), tip = $('.reading circle');
+  const gallery = $('.gallery'), hero = $('.hero');
+  let frame = 0;
+  function paint() {
+    frame = 0;
+    if (reduced.matches) return;
+    const height = window.innerHeight;
+    const width = document.documentElement.clientWidth;
+    const length = document.documentElement.scrollHeight - height;
+    const progress = length > 0 ? Math.max(0, Math.min(1, scrollY / length)) : 0;
+    const rect = gallery.getBoundingClientRect();
+    const offset = Math.max(-1, Math.min(1, (height - rect.top * 2 - rect.height) / (height + rect.height)));
+    line.setAttribute('d', 'M0 2H' + width);
+    line.style.strokeDashoffset = 1 - progress;
+    tip.setAttribute('cx', width * progress);
+    tip.style.visibility = progress > 0 ? 'visible' : 'hidden';
+    const travel = width < 740 ? 5 : 10;
+    hero.style.setProperty('--drift', Math.min(travel, Math.max(0, scrollY * .045)) + 'px');
+    gallery.style.setProperty('--drift', offset * travel + 'px');
+  }
+  function schedule() {
+    if (!frame && !reduced.matches) frame = requestAnimationFrame(paint);
+  }
+  addEventListener('scroll', schedule, {passive:true});
+  addEventListener('resize', schedule);
+  reduced.addEventListener('change', schedule);
+  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.body);
+  schedule();
+}
+setupReadingMotion();

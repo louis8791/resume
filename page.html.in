@@ -9,6 +9,10 @@
 <script defer src="@js@"></script>
 </head>
 <body id="top">
+<svg class="reading" aria-hidden="true" width="100%" height="4">
+  <path pathLength="1" d="M0 2H1" stroke-width="3" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <circle r="2" cy="2"/>
+</svg>
 <header><div class="wrap bar">
 <a class="logo" href="#top" aria-label="Louis Chang 首頁"><svg width="38" viewBox="0 0 40 36" aria-hidden="true"><path d="M12 3 3 30h14M36 6H24l-6 17h14" stroke="currentColor" stroke-width="5" fill="none"/></svg>Louis Chang</a>
 <nav><a href="#featured">精選作品</a><a href="#projects">專案庫</a><a href="#about">關於我</a><a class="gh" href="https://github.com/louis8791">GitHub ↗</a></nav>
@@ -17,7 +21,7 @@
 <div class="hero wrap">
 <div class="intro">
 <small><i></i> AI APPLICATION ENGINEER</small>
-<h1>張謦安 <em>Louis Chang</em></h1>
+<h1 aria-label="張謦安 Louis Chang"><span>張</span><span>謦</span><span>安</span> <em>Louis Chang</em></h1>
 <h2>從法律辯論走進 AI 開發。</h2>
 <p>我在台北從事 AI 應用開發。我用 Python 做影像檢測、影音剪輯和資料分析工具，讓人能回頭查證 AI 的每個判斷。</p>
 <div class="actions"><a href="#featured">看精選作品　↓</a><a href="#about">我的經歷 ↗</a></div>
