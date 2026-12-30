@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人履歷</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f4f8;
+            padding: 30px;
+        }
+
+        .card {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px #00000015;
+        }
+
+        h1 {
+            color: #183153;
+        }
+
+        h2 {
+            color: #2874a6;
+            border-bottom: 2px solid #eeeeee;
+            padding-bottom: 8px;
+        }
+
+        button {
+            background: #2874a6;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #183153;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 8px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>張謦安</h1>
+        <p>AI 應用工程師</p>
+
+        <h2>自我介紹</h2>
+        <p>喜歡學習人工智慧與網頁開發。</p>
+
+        <h2>專業技能</h2>
+        <ul>
+            <li>Python</li>
+            <li>HTML / CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h2>專案經驗</h2>
+        <p>AI 智慧客服系統</p>
+        <p>文件問答系統</p>
+
+        <button onclick="hello()">聯絡我</button>
+    </div>
+
+    <script>
+        function hello() {
+            alert("感謝您的聯絡！");
+        }
+    </script>
+</body>
+</html>
